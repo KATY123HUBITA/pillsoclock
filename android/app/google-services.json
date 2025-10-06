@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "452063600099",
+    "project_id": "dbpillsoclock",
+    "storage_bucket": "dbpillsoclock.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:452063600099:android:2db7dea36411b9492694d6",
+        "android_client_info": {
+          "package_name": "com.example.pillsoclock"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2SI0eqsZvFlM0EmNTFmsKEZ5ZBkF8Nsg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:452063600099:android:4d150eeead7d9eaa2694d6",
+        "android_client_info": {
+          "package_name": "com.pillsoclock.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2SI0eqsZvFlM0EmNTFmsKEZ5ZBkF8Nsg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
